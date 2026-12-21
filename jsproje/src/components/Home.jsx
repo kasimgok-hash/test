@@ -13,7 +13,7 @@ const Home = () => {
         if (!res.ok) {
           throw new Error("Sunucu yanıt vermedi");
         }
-        return res.json(); // Veriyi JSON formatına dönüştürür
+        return res.json(); 
       })
       .then((data) => {
         console.log("Gelen Veri:", data); 

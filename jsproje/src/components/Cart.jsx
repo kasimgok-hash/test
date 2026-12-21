@@ -23,7 +23,7 @@ const Cart = () => {
   // Ürünü sepetten silen fonksiyon
   const removeFromCart = (product) => {
     fetch(`http://localhost:3000/cart/${product.id}`, {
-      method: "DELETE", // HTTP metodunu DELETE olarak belirtiyoruz
+      method: "DELETE", 
     })
       .then((res) => {
         if (res.ok) {
